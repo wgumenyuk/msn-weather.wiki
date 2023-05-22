@@ -87,6 +87,8 @@ Performs a search on YouTube.
 
 # Types
 ### `Video`
+Video.
+
 | Property | Type | Description |
 |---|---|---|
 | `id` | `string` | Video ID. |
@@ -99,4 +101,18 @@ Performs a search on YouTube.
 | `isLive` | `boolean` | Whether a video is a livestream or not. |
 | `formats` | [`Format[]`](#format) | List of available audio formats. |
 
-> **Note:** `formats` is filled with available audio formats when using the [`getVideo()`](getvideourl-options) or [`getVideoFormats()`](getvideoformatsurl-options) methods.
+> ⚠️ **Note:** `formats` is filled with available audio formats only when using the [`getVideo()`](getvideourl-options) or [`getVideoFormats()`](getvideoformatsurl-options) methods.
+
+<br/>
+
+### `Format`
+Audio format.
+
+| Property | Type | Description |
+|---|---|---|
+| `url` | `string` | Audio format URL. |
+| `itag` | `number` | Format code. See this [gist](https://gist.github.com/AgentOak/34d47c65b1d28829bb17c24c04a0096f) for more information. |
+| `mimeType` | `string` | MIME type. |
+| `codec` | `string` | Audio codec. |
+| `bitrate` | `number` | Audio bitrate. |
+| `isLive?` | `boolean` | Whether the format is a live format or not. |
