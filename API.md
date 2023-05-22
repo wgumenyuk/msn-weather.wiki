@@ -154,7 +154,7 @@ Playlist.
 |`channelUrl`|`string`|Channel URL of the playlist owner.|
 |`channelName`|`string`|Channel name of the playlist owner.|
 |`thumbnails`|[`Thumbnail[]`](#thumbnail)|List of available thumbnails.|
-|`videos`|[`VideoMeta[]`(#videometa)]|List of videos from the playlist.|
+|`videos`|[`VideoMeta[]`](#videometa)|List of videos from the playlist.|
 
 <br/>
 
