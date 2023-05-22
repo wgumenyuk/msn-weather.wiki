@@ -81,7 +81,7 @@ Performs a search on YouTube.
 | `url` | `string` | ❌ |  | Playlist URL. |
 | `options` | [`SearchOptions`](#searchoptions) | ✔️ | See [`SearchOptions`](#searchoptions). | Search options. |
 
-**Returns:** <pre>Promise&lt;<a href="#video">Video</a>[]&gt;</pre>
+**Returns:** <pre>Promise&lt;<a href="#videometa">VideoMeta</a>[]&gt;</pre>
 
 <br/>
 
@@ -112,6 +112,11 @@ Video.
 | `formats` | [`Format[]`](#format) | List of available audio formats. |
 
 > ⚠️ **Note:** `formats` is filled with available audio formats only when using the [`getVideo()`](getvideourl-options) or [`getVideoFormats()`](getvideoformatsurl-options) methods.
+
+<br/>
+
+### `VideoMeta`
+See [`Video`](#video), except without `formats`.
 
 <br/>
 
