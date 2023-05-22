@@ -143,6 +143,21 @@ See [`Video`](#video), except without `formats`.
 
 <br/>
 
+### `Playlist`
+Playlist.
+
+| Property | Type | Description |
+|---|---|---|
+|`id`|`string`|Playlist ID.|
+|`url`|`string`|Playlist URL.|
+|`title`|`string`|Playlist title.|
+|`channelUrl`|`string`|Channel URL of the playlist owner.|
+|`channelName`|`string`|Channel name of the playlist owner.|
+|`thumbnails`|[`Thumbnail[]`](#thumbnail)|List of available thumbnails.|
+|`videos`|[`VideoMeta[]`(#videometa)]|List of videos from the playlist.|
+
+<br/>
+
 ### `Format`
 Audio format.
 
