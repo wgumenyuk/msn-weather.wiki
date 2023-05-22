@@ -1,0 +1,103 @@
+# API
+Spyter provides a modern and consistent API. It allows you to easily search on YouTube and retrieve information about videos and playlists.
+
+## Videos
+### `isVideoUrl(url)`
+Checks whether a URL matches the format of a video URL on YouTube.
+
+| Parameter | Type | Optional | Default | Description |
+|---|---|---|---|---|
+| `url` | `unknown` | ❌ |  | Video URL. |
+
+**Returns:** <pre>boolean</pre>
+
+<br/>
+
+### `getVideoMeta(url, [options])`
+Gets the metadata of a video.
+
+| Parameter | Type | Optional | Default | Description |
+|---|---|---|---|---|
+| `url` | `string` | ❌ |  | Video URL. |
+| `options` | [`VideoOptions`](#videooptions) | ✔️ | See [`VideoOptions`](#videooptions). | Video retrieval options. |
+
+**Returns:** <pre>Promise&lt;<a href="#videometa">VideoMeta</a>&gt;</pre>
+
+<br/>
+
+### `getVideoFormats(url, [options])`
+Gets the audio formats of a video.
+
+| Parameter | Type | Optional | Default | Description |
+|---|---|---|---|---|
+| `url` | `string` | ❌ |  | Video URL. |
+| `options` | [`VideoOptions`](#videooptions) | ✔️ | See [`VideoOptions`](#videooptions). | Video retrieval options. |
+
+**Returns:** <pre>Promise&lt;<a href="#format">Format</a>[]&gt;</pre>
+
+<br/>
+
+### `getVideo(url, [options])`
+Gets the metadata and audio formats of a video.
+
+| Parameter | Type | Optional | Default | Description |
+|---|---|---|---|---|
+| `url` | `string` | ❌ |  | Video URL. |
+| `options` | [`VideoOptions`](#videooptions) | ✔️ | See [`VideoOptions`](#videooptions). | Video retrieval options. |
+
+**Returns:** <pre>Promise&lt;<a href="#video">Video</a>&gt;</pre>
+
+<br/>
+
+## Playlists
+### `isPlaylistUrl(url)`
+Checks whether a URL matches the format of a playlist URL on YouTube.
+
+| Parameter | Type | Optional | Default | Description |
+|---|---|---|---|---|
+| `url` | `unknown` | ❌ |  | Playlist URL. |
+
+**Returns:** <pre>boolean</pre>
+
+<br/>
+
+### `getPlaylist(url, [options])`
+Retrieves information about a playlist on YouTube.
+
+| Parameter | Type | Optional | Default | Description |
+|---|---|---|---|---|
+| `url` | `string` | ❌ |  | Playlist URL. |
+| `options` | [`PlaylistOptions`](#playlistoptions) | ✔️ | See [`PlaylistOptions`](#playlistoptions). | Playlist retrieval options. |
+
+**Returns:** <pre>Promise&lt;<a href="#playlist">Playlist</a>&gt;</pre>
+
+<br/>
+
+## Search
+### `search(query, [options])`
+Performs a search on YouTube.
+
+| Parameter | Type | Optional | Default | Description |
+|---|---|---|---|---|
+| `url` | `string` | ❌ |  | Playlist URL. |
+| `options` | [`SearchOptions`](#searchoptions) | ✔️ | See [`SearchOptions`](#searchoptions). | Search options. |
+
+**Returns:** <pre>Promise&lt;<a href="#video">Video</a>[]&gt;</pre>
+
+<br/>
+
+## Types
+### `Video`
+| Property | Type | Description |
+|---|---|---|
+| `id` | `string` | Video ID. |
+| `url` | `string` | Video URL. |
+| `title` | `string` | Video title. |
+| `channelUrl` | `string` | Channel URL. |
+| `channelName` | `string` | Channel name. |
+| `thumbnails` | [`Thumbnail[]`](#thumbnail) | List of available thumbnails. |
+| `duration` | `number` | Duration in seconds. |
+| `isLive` | `boolean` | Whether a video is a livestream or not. |
+| `formats` | [`Format[]`](#format) | List of available audio formats. |
+
+> **Note:** `formats` is filled with available audio formats when using the [`getVideo()`](getvideourl-options) or [`getVideoFormats()`](getvideoformatsurl-options) methods.
