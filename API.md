@@ -96,6 +96,29 @@ Video retrieval options.
 
 <br/>
 
+### `PlaylistOptions`
+Playlist retrieval options.
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+|`maxPages?`|`number`|`1`|Maximum number of pages to retrieve.|
+|`maxVideos?`|`number`|`100`|Maximum number of videos to retrieve.|
+|`language?`|`string`|`en`|[ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1_codes) language code (e.g., `en`, `de`).|
+|`region?`|`string`|`US`|[ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) region code (e.g., `US`, `DE`).|
+
+<br/>
+
+### `SearchOptions`
+Search options.
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+|`maxVideos?`|`number`|`1`|Maximum number of videos to retrieve.|
+|`language?`|`string`|`en`|[ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1_codes) language code (e.g., `en`, `de`).|
+|`region?`|`string`|`US`|[ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) region code (e.g., `US`, `DE`).|
+
+<br/>
+
 ### `Video`
 Video.
 
@@ -107,7 +130,7 @@ Video.
 | `channelUrl` | `string` | Channel URL. |
 | `channelName` | `string` | Channel name. |
 | `thumbnails` | [`Thumbnail[]`](#thumbnail) | List of available thumbnails. |
-| `duration` | `number` | Duration in seconds. |
+| `duration` | `number` | Duration in seconds. If the video is live, `duration` will be `Infinity`. |
 | `isLive` | `boolean` | Whether a video is a livestream or not. |
 | `formats` | [`Format[]`](#format) | List of available audio formats. |
 
