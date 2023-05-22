@@ -1,7 +1,6 @@
-# API
 Spyter provides a modern and consistent API. It allows you to easily search on YouTube and retrieve information about videos and playlists.
 
-## Videos
+# Videos
 ### `isVideoUrl(url)`
 Checks whether a URL matches the format of a video URL on YouTube.
 
@@ -49,7 +48,7 @@ Gets the metadata and audio formats of a video.
 
 <br/>
 
-## Playlists
+# Playlists
 ### `isPlaylistUrl(url)`
 Checks whether a URL matches the format of a playlist URL on YouTube.
 
@@ -73,7 +72,7 @@ Retrieves information about a playlist on YouTube.
 
 <br/>
 
-## Search
+# Search
 ### `search(query, [options])`
 Performs a search on YouTube.
 
@@ -86,7 +85,7 @@ Performs a search on YouTube.
 
 <br/>
 
-## Types
+# Types
 ### `Video`
 | Property | Type | Description |
 |---|---|---|
