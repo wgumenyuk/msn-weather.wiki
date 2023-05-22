@@ -86,6 +86,16 @@ Performs a search on YouTube.
 <br/>
 
 # Types
+### `VideoOptions`
+Video retrieval options.
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+|`language?`|`string`|`en`|[ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1_codes) language code (e.g., `en`, `de`).|
+|`region?`|`string`|`US`|[ISO 3166-2](https://en.wikipedia.org/wiki/ISO_3166-2) region code (e.g., `US`, `DE`).|
+
+<br/>
+
 ### `Video`
 Video.
 
@@ -116,3 +126,16 @@ Audio format.
 | `codec` | `string` | Audio codec. |
 | `bitrate` | `number` | Audio bitrate. |
 | `isLive?` | `boolean` | Whether the format is a live format or not. |
+
+<br/>
+
+### `Thumbnail`
+Video thumbnail.
+
+| Property | Type | Description |
+|---|---|---|
+| `url` | `string` | Thumbnail URL. |
+| `width` | `number` | Width in `px`. |
+| `height` | `number` | Height in `px`. |
+
+<br/>
